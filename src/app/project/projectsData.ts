@@ -103,7 +103,7 @@ const projectsData: Record<string, any> = {
       { title: "Mobile App Ownership:", desc: "Implemented the complete end-to-end frontend architecture in Flutter, utilizing the BLoC (Business Logic Component) pattern for scalable and predictable state management, alongside secure authentication and role-based UI rendering." },
       { title: "Cross-Functional Coordination:", desc: "Collaborated closely with UI/UX designers to translate high-fidelity mockups into pixel-perfect UI components and responsive screens. Coordinated directly with Backend developers (.NET) to align API contracts and handle complex JSON data structures efficiently." },
       { title: "Advanced Interactive UI:", desc: "Built complex interface interactions for dual workflows, including multi-step Job Posting forms with debounce auto-save for HR, and dynamic search, filtering, and application submission flows for Candidates." },
-      { title: "State & Error Handling:", desc: "Leveraged BLoC events and states to gracefully handle loading, empty, and error scenarios across all screens. Integrated debounce capabilities for real-time auto-saving to prevent data loss during the job posting process.." }
+      { title: "State & Error Handling:", desc: "Leveraged BLoC events and states to gracefully handle loading, empty, and error scenarios across all screens. Integrated debounce capabilities for real-time auto-saving to prevent data loss during the job posting process." }
     ],
     systemDeployment: {
       desc: "The current deployment keeps the product surfaces, application API, and data layer independently maintainable.",

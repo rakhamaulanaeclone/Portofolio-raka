@@ -88,7 +88,7 @@ export default function Hero() {
             <p className="text-slate-600 leading-relaxed mb-6 sm:mb-8 lg:mb-10 text-sm sm:text-lg xl:text-xl 2xl:text-2xl">
               A dedicated <strong className="text-slate-900">software engineer</strong> from{' '}
               <strong className="text-slate-900">Politeknik Elektronika Negeri Surabaya (PENS)</strong> with{' '}
-              <strong className="text-slate-900">3+ years of experience</strong> specializing in{' '}
+              <strong className="text-slate-900">2+ years of experience</strong> specializing in{' '}
               <strong className="text-slate-900">web development</strong> and{' '}
               <strong className="text-slate-900">mobile applications</strong>. With experience leading
               development teams as a <strong className="text-slate-900">Product Owner</strong>, I bridge
